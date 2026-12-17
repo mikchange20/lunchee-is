@@ -1,5 +1,22 @@
 # lunchee.is – hosting
 
+**Since 17.12.2026: Vercel** (team mikchange20, project `lunchee-is`). The domain stays registered at SEOHOST (nameservers ns1/ns2.seohost.pl); only these DNS records point to Vercel:
+
+| Type | Name | Value |
+|---|---|---|
+| A | @ | 216.150.1.1 |
+| A | @ | 216.150.16.1 |
+| CNAME | www | 772c1c39052c2a80.vercel-dns-016.com. |
+
+`vercel.json` proxies the shop from the panel: lunchee.is/verslun → panel.lunchee.is/verslun (plus /_next, /shop, /lunchee, /api/verslun).
+Mail (MX smtp.google.com) and TXT records are unchanged.
+
+**Rollback** – old values before the move: A @ 213.239.134.14 and A www 213.239.134.14 (SEOHOST h104).
+
+---
+
+## Previous setup (until 17.12.2026)
+
 **Current setup (27.10.2026):** the domain lunchee.is is hosted on Natalia's SEOHOST server.
 Every push to `main` uploads the site there automatically via `.github/workflows/deploy-seohost.yml` (FTPS),
 once these 4 secrets exist in GitHub → Settings → Secrets and variables → Actions:

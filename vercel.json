@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/verslun", "destination": "https://panel.lunchee.is/verslun" },
+    { "source": "/verslun/:path*", "destination": "https://panel.lunchee.is/verslun/:path*" },
+    { "source": "/_next/:path*", "destination": "https://panel.lunchee.is/_next/:path*" },
+    { "source": "/shop/:path*", "destination": "https://panel.lunchee.is/shop/:path*" },
+    { "source": "/lunchee/:path*", "destination": "https://panel.lunchee.is/lunchee/:path*" },
+    { "source": "/api/verslun", "destination": "https://panel.lunchee.is/api/verslun" },
+    { "source": "/api/verslun/:path*", "destination": "https://panel.lunchee.is/api/verslun/:path*" }
+  ]
+}
